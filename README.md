@@ -1,4 +1,4 @@
-
+![Tufel Panara Banner](banner.png)
 # Hi, I'm Tufel Panara 👋
 
 ### AI Specialist | Web Developer | Graphic Designer
